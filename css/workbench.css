@@ -1,0 +1,26 @@
+:root {
+  --workbench-accent: #7c3aed;
+}
+
+#page-header,
+#web_bg {
+  background: linear-gradient(135deg, #0b1020 0%, #16122b 48%, #111827 100%);
+}
+
+#nav .site-page,
+#site-title,
+#site-subtitle {
+  text-shadow: 0 2px 18px rgba(15, 23, 42, 0.42);
+}
+
+#recent-posts > .recent-post-item,
+.card-widget,
+.layout > div:first-child:not(.recent-posts) {
+  border: 1px solid rgba(124, 58, 237, 0.1);
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.08);
+}
+
+a:hover,
+#article-container a {
+  color: var(--workbench-accent);
+}
