@@ -195,9 +195,22 @@
 <h2 id="背景"><a href="#背景" class="headerlink" title="背景"></a>背景</h2><ul>
 <li><input disabled="" type="checkbox"> 几乎所有 Transformer 类模型的默认配置里都有 warmup，但很少有人说清楚在什么情况下它是<strong>必需的</strong>。</li>
 </ul>
-<h2 id="实验设计"><a href="#实验设计" class="headerlink" title="实验设计"></a>实验设计</h2><p>-<br>| 列1 | 列2 |</p>
-<hr>
-<p>|—|—|<br>|  |  |<br>固定 seed &#x3D; 42</p>
+<h2 id="实验设计"><a href="#实验设计" class="headerlink" title="实验设计"></a>实验设计</h2><table>
+<thead>
+<tr>
+<th>列1</th>
+<th>列2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>固定 seed &#x3D; 42</td>
+<td></td>
+</tr>
+</tbody></table>
 <ul>
 <li>warmup_ratio ∈ {0, 0.03, 0.06, 0.1}</li>
 <li>batch_size ∈ {32, 128}</li>
